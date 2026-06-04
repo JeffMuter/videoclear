@@ -1,0 +1,11 @@
+{
+  "tools": {
+    "write": "allow",
+    "edit":  "allow"
+  },
+  "bash": {
+    "nix search*": "deny",
+    "rm -rf *":    "deny",
+    "*":           "allow"
+  }
+}
